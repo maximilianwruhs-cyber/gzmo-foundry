@@ -5,6 +5,7 @@
   <a href="https://huggingface.co/gzmo"><img src="https://img.shields.io/badge/Hugging_Face-26,364+_Downloads-FFD21E?style=flat-square&logo=huggingface&logoColor=0B0D14" alt="Hugging Face" /></a>
   <a href="https://gzmo.at/sponsor"><img src="https://img.shields.io/badge/%E2%99%A5_Sponsor-Back_the_Lab-FF4D6D?style=flat-square" alt="Sponsor" /></a>
   <a href="https://ko-fi.com/gzmo_ai"><img src="https://img.shields.io/badge/Ko--fi-0%25_Fee-34D399?style=flat-square&logo=ko-fi&logoColor=0B0D14" alt="Ko-fi" /></a>
+  <a href="https://x.com/MaxMohnfeld"><img src="https://img.shields.io/badge/X-@MaxMohnfeld-0B0D14?style=flat-square&logo=x&logoColor=white" alt="X @MaxMohnfeld" /></a>
 </p>
 
 Public engineering companion for the **`gzmo/GZ-*` Sovereign Edge GGUF** ecosystem on Hugging Face (`26,364+` downloads). Contains the runnable Zero-Oracle 4-Tier Hydra router, hardware-verified NVML energy/quantization laws, `CKV-002` sidecar perplexity receipts, and copy-paste `llama-server` serving commands.
